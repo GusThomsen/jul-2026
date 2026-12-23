@@ -1,0 +1,34 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Merry Christmas</title><style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;background:#17352e;color:#fbf7ee;font:18px/1.6 Georgia,"Times New Roman",serif;overflow-x:hidden}
+.heart{display:block;width:min(66vw,290px);overflow:visible}
+.red{fill:#c8202f}.white{fill:#fbf7ee}
+.half{transition:transform 1.1s cubic-bezier(.6,0,.3,1),opacity .9s .25s}
+#cover{position:fixed;inset:0;width:100%;border:0;padding:24px;background:#17352e;color:inherit;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:opacity .6s .8s,visibility 0s 1.4s}
+#cover b{font-weight:400;font-size:clamp(32px,9vw,50px);line-height:1.15;text-align:center;overflow-wrap:anywhere}
+#cover:focus-visible{outline:3px solid #fbf7ee;outline-offset:-10px}
+.open #cover{opacity:0;visibility:hidden}
+.open .red{transform:translateY(-130px);opacity:0}.open .white{transform:translateX(-130px);opacity:0}
+main{max-width:620px;margin:auto;padding:28px 22px 64px;visibility:hidden}
+.open main{visibility:visible}
+main img{display:block;width:100%;max-height:70vh;object-fit:contain;margin-bottom:30px}
+h1{font-weight:400;font-size:clamp(32px,8.5vw,48px);line-height:1.15;margin:0 0 16px;text-wrap:balance;overflow-wrap:anywhere}
+p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.from{margin-top:30px;font-style:italic}
+@media(prefers-reduced-motion:reduce){.half,#cover{transition:none}}
+</style></head><body>
+<button id="cover">
+<b>Glædelig jul</b>
+<svg class="heart" viewBox="-88 -42 176 188" aria-hidden="true"><g transform="rotate(45)"><g class="half white"><path d="M0 0A50 50 0 0 0 0 100z"/><path d="M0 25h25v25h-25z"/><path d="M0 75h25v25h-25z"/><path d="M25 0h25v25h-25z"/><path d="M25 50h25v25h-25z"/><path d="M50 25h25v25h-25z"/><path d="M50 75h25v25h-25z"/><path d="M75 0h25v25h-25z"/><path d="M75 50h25v25h-25z"/></g><g class="half red"><path d="M0 0A50 50 0 0 1 100 0z"/><path d="M0 0h25v25h-25z"/><path d="M0 50h25v25h-25z"/><path d="M25 25h25v25h-25z"/><path d="M25 75h25v25h-25z"/><path d="M50 0h25v25h-25z"/><path d="M50 50h25v25h-25z"/><path d="M75 25h25v25h-25z"/><path d="M75 75h25v25h-25z"/></g></g></svg>
+<span>Tap to open</span>
+</button>
+
+<!-- EDIT THE TEXTS BELOW -->
+<main>
+<img src="photo.jpg" alt="">
+<h1>Ét styks 'skab forbindelse'</h1>
+<p>Ubiquiti UniFi Access Point</p>
+<p class="from">Fra din unge søn</p></main>
+<script>document.getElementById('cover').onclick=function(){document.body.classList.add('open')}</script>
+</body></html>
